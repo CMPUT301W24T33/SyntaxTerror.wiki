@@ -1,10 +1,19 @@
 <h1>User Interface Mockups</h1>
-<h2><b>Organizer</b></h2>
+<details open>
+<summary><h2><b>Organizer</b></h2></summary>
 
-<div data-role="collapsible">
-<h3>Version 0.0</h3>
+<details open>
+<summary><h3>Version 0.0</h3></summary>
 <p>content stuff</p>
-</div>
+</details>
+</details>
 
-<h2>Attendee</h2>
-<h3>Version 0.0</h3>
+<details open>
+<summary><h2>Attendee</h2></summary>
+
+<details open>
+<summary><h3>Version 0.0</h3></summary>
+<p>more content</p>
+</details>
+
+</details>
