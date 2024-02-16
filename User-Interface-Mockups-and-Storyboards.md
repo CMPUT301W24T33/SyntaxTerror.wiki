@@ -7,5 +7,5 @@ To view Storyboard sequences see the [storyboards](https://github.com/CMPUT301W2
 
 
 ## Figma Mockups Link
-[Link](https://www.figma.com/file/UkxPgLzCKnE7L30Y4NfDBx/UI-Mockups?type=design&node-id=0-1&mode=design&t=uH6pBM5yerrknbsL-0) to Figma Mockups page for editing (link is not for submission purposes)
+[Link](https://www.figma.com/file/UkxPgLzCKnE7L30Y4NfDBx/UI-Mockups?type=design&node-id=0-1&mode=design&t=uH6pBM5yerrknbsL-0) to Figma Mockups page for future revisions. (link is not for submission purposes)
 
