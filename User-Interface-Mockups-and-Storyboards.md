@@ -1,5 +1,5 @@
 ## UI Mockups
-To view UI Mockups images see the [images](https://github.com/CMPUT301W24T33/SyntaxTerror/blob/main/doc/UI_Mockups/current_ui_mockups/current_ui_mockups.pdf) folder.
+To view UI Mockups images see the [UI Mockups](https://github.com/CMPUT301W24T33/SyntaxTerror/blob/main/doc/UI_Mockups/current_ui_mockups/current_ui_mockups.pdf) folder.
 
 
 ## Storyboard Sequence
