@@ -4,9 +4,9 @@ To view UI Mockups images see the [images](https://github.com/CMPUT301W24T33/Syn
 
 ## Storyboard Sequence
 To view Storyboard sequences see the [storyboards](https://github.com/CMPUT301W24T33/SyntaxTerror/tree/main/doc/storyboard_sequences) folder.
-For specific user types, see [Admin Storyboard](https://github.com/CMPUT301W24T33/SyntaxTerror/blob/main/doc/storyboard_sequences/Admin%20Storyboard.pdf),
-[Attendee Storyboard](https://github.com/CMPUT301W24T33/SyntaxTerror/blob/main/doc/storyboard_sequences/Attendee%20Storyboard.pdf),
-and [Organizer Storyboard](https://github.com/CMPUT301W24T33/SyntaxTerror/blob/main/doc/storyboard_sequences/Organizer%20Storyboard.pdf). To view all storyboards in one file (if you dare), see [Full Storyboard](https://github.com/CMPUT301W24T33/SyntaxTerror/blob/main/doc/storyboard_sequences/full_storyboard_sequence.pdf)
+For specific user types, see [Admin Storyboard](https://github.com/CMPUT301W24T33/SyntaxTerror/blob/main/doc/storyboard_sequences/admin_storyboard_sequence_v2.pdf),
+[Attendee Storyboard](https://github.com/CMPUT301W24T33/SyntaxTerror/blob/main/doc/storyboard_sequences/attendee_storyboard_sequence_v2.pdf),
+and [Organizer Storyboard](https://github.com/CMPUT301W24T33/SyntaxTerror/blob/main/doc/storyboard_sequences/organizer_storyboard_sequence_v2.pdf). To view all storyboards in one file (if you dare), see [Full Storyboard](https://github.com/CMPUT301W24T33/SyntaxTerror/blob/main/doc/storyboard_sequences/full_storyboard_sequence_v2.pdf)
 
 
 ## Figma Mockups Link
