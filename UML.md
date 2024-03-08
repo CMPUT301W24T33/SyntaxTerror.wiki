@@ -1,6 +1,7 @@
 [Master UML Diagram](https://github.com/CMPUT301W24T33/SyntaxTerror/blob/main/doc/UML/Master.svg)
 
 UML Component Groupings:
+
 [Activities](https://github.com/CMPUT301W24T33/SyntaxTerror/blob/main/doc/UML/Activities.svg)
 
 [Admin Group](https://github.com/CMPUT301W24T33/SyntaxTerror/blob/main/doc/UML/Admin.svg)
