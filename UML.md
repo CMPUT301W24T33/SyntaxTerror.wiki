@@ -12,8 +12,6 @@
 
 [Events](https://github.com/CMPUT301W24T33/SyntaxTerror/blob/main/doc/UML/Events.svg)
 
-[Master](https://github.com/CMPUT301W24T33/SyntaxTerror/blob/main/doc/UML/Master.svg)
-
 [Organizer](https://github.com/CMPUT301W24T33/SyntaxTerror/blob/main/doc/UML/Organizer.svg)
 
 [QRCode](https://github.com/CMPUT301W24T33/SyntaxTerror/blob/main/doc/UML/QrCode.svg)
